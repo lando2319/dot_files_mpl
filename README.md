@@ -11,3 +11,5 @@ remoteClient directory is for clean version of .vimrc involving limited plugins
 
 XVIM is an Xcode plugin
 https://github.com/XVimProject/XVim
+
+VS Code `ship-master` extension (drumpad knob: sync staging and push it to master): [vscode/ship-master](vscode/ship-master/README.md)

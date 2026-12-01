@@ -1,0 +1,10 @@
+{
+  "name": "ship-master",
+  "displayName": "Ship staging to master",
+  "publisher": "local",
+  "version": "0.0.1",
+  "engines": { "vscode": "^1.80.0" },
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": { "commands": [{ "command": "shipMaster.run", "title": "Ship staging → master" }] }
+}
